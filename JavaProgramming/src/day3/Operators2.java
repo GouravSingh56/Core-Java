@@ -17,6 +17,7 @@ public class Operators2 {
 	    System.out.println(b>=c); //true
 	    System.out.println(a<c);  //false
 	    System.out.println(c<=b); //true
+	    b=2;
 	    System.out.println(b!=a); //true
 	    System.out.println(c==a); //false
 	    
